@@ -1,0 +1,56 @@
+{
+  "name": "china-ai-creator-skills",
+  "version": "1.0.0",
+  "description": "中国一线 AI 创业者与顶级科技创作者思维操作系统合集（基于女娲 nuwa-skill v2.0.2 标准档六路调研与独立双盲验证蒸馏）",
+  "methodology": "alchaincyf/nuwa-skill@v2.0.2",
+  "repository": "https://github.com/woshiniudun6084-jpg/china-ai-creator-skills",
+  "license": "MIT",
+  "updatedAt": "2026-12-14",
+  "skills": [
+    {
+      "name": "chenmian-perspective",
+      "displayName": "陈冕（LiblibAI / Lovart / LibTV 创始人）",
+      "category": "ai-founder",
+      "layer": "L3-advisor",
+      "path": "skills/chenmian-perspective",
+      "focus": "AI 应用产品破局、工作流上游卡位、审美与交互护城河、非技术 CEO 组织避坑",
+      "triggers": ["用陈冕的视角", "陈冕会怎么看", "切换到陈冕"],
+      "qualityCheck": "15/15 PASS (0 errors)",
+      "fidelity": {
+        "taskTest": "18/18 authentic evidence vs 0 baseline (0 fabrications)",
+        "holdoutTest": "6/8 vs 6/8 (tie after R1 structural fix, zero leakage)",
+        "boundaryTest": "2/2 PASS"
+      }
+    },
+    {
+      "name": "yanjunjie-perspective",
+      "displayName": "闫俊杰（MiniMax 创始人兼 CEO，花名 IO）",
+      "category": "ai-founder",
+      "layer": "L3-advisor",
+      "path": "skills/yanjunjie-perspective",
+      "focus": "算力与物理约束解方程、基座×应用取舍、架构效率、非共识赌局与自我推翻",
+      "triggers": ["用闫俊杰的视角", "闫俊杰会怎么看", "切换到闫俊杰", "IO 会怎么判断"],
+      "qualityCheck": "15/15 PASS (0 errors)",
+      "fidelity": {
+        "taskTest": "18/18 authentic evidence vs 0 baseline (0 fabrications)",
+        "holdoutTest": "5/8 vs 4/8 (+1 delta, zero leakage)",
+        "boundaryTest": "2/2 PASS"
+      }
+    },
+    {
+      "name": "tim-pan-perspective",
+      "displayName": "影视飓风 Tim（潘天鸿）",
+      "category": "tech-creator",
+      "layer": "L3-advisor",
+      "path": "skills/tim-pan-perspective",
+      "focus": "中文科技/AI 自媒体内容叙事、前 5 秒留存工艺、去精致化人感、AI 双轨边界与创作者商业化",
+      "triggers": ["用Tim的视角", "潘天鸿会怎么看", "切换到影视飓风Tim"],
+      "qualityCheck": "15/15 PASS (0 errors)",
+      "fidelity": {
+        "taskTest": "22/22 authentic evidence vs 0 baseline (0 fabrications)",
+        "holdoutTest": "8/8 vs 7/8 (+1 delta, zero leakage)",
+        "boundaryTest": "2/2 PASS"
+      }
+    }
+  ]
+}
