@@ -22,13 +22,13 @@ Every skill folder is fully self-contained (`SKILL.md`, `FIDELITY.md`, `referenc
 
 ```bash
 # Install via Vercel skills CLI (Claude Code, Codex, Cursor, Gemini CLI, etc.)
-npx skills add woshiniudun6084-jpg/china-ai-creator-skills
+npx skills add woshiniudunisaac/china-ai-creator-skills
 
 # Or install a single skill
-npx skills add woshiniudun6084-jpg/china-ai-creator-skills --skill tim-pan-perspective
+npx skills add woshiniudunisaac/china-ai-creator-skills --skill tim-pan-perspective
 
 # Or clone and symlink locally
-git clone https://github.com/woshiniudun6084-jpg/china-ai-creator-skills.git
+git clone https://github.com/woshiniudunisaac/china-ai-creator-skills.git
 cd china-ai-creator-skills
 bash scripts/install_local.sh install ~/.claude/skills
 ```

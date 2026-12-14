@@ -32,21 +32,21 @@
 
 ```bash
 # 安装本仓库全部 3 个顾问 Skill
-npx skills add woshiniudun6084-jpg/china-ai-creator-skills
+npx skills add woshiniudunisaac/china-ai-creator-skills
 
 # 或按需安装单个 Skill
-npx skills add woshiniudun6084-jpg/china-ai-creator-skills --skill chenmian-perspective
-npx skills add woshiniudun6084-jpg/china-ai-creator-skills --skill yanjunjie-perspective
-npx skills add woshiniudun6084-jpg/china-ai-creator-skills --skill tim-pan-perspective
+npx skills add woshiniudunisaac/china-ai-creator-skills --skill chenmian-perspective
+npx skills add woshiniudunisaac/china-ai-creator-skills --skill yanjunjie-perspective
+npx skills add woshiniudunisaac/china-ai-creator-skills --skill tim-pan-perspective
 ```
 
 ### 方式 2：使用 `cc-switch` / `skills-manager` 桌面客户端
-在 Skills 仓库管理中添加 `https://github.com/woshiniudun6084-jpg/china-ai-creator-skills`，勾选需要同步的 AI 客户端一键安装。
+在 Skills 仓库管理中添加 `https://github.com/woshiniudunisaac/china-ai-creator-skills`，勾选需要同步的 AI 客户端一键安装。
 
 ### 方式 3：本地克隆 + 软链脚本（零依赖，方便长期维护）
 
 ```bash
-git clone https://github.com/woshiniudun6084-jpg/china-ai-creator-skills.git
+git clone https://github.com/woshiniudunisaac/china-ai-creator-skills.git
 cd china-ai-creator-skills
 
 # 安装到 Claude Code / Gemini CLI / Codex（默认 ~/.claude/skills）
